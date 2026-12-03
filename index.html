@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhine · Private AI, tuned for one job</title>
+<meta name="description" content="I tune AI to do one specific job for your business, privately, and show you the numbers. Knoxville, TN.">
+<meta property="og:title" content="Rhine · Private AI, tuned for one job">
+<meta property="og:description" content="Custom AI agents, task tuning and private local setups for small businesses. Before-and-after numbers for every project.">
+<meta property="og:image" content="https://rhinerad.github.io/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#fbfaf7; --surface:#ffffff; --ink:#1b1b1a; --ink2:#5d5b56; --line:#e7e4dd;
+  --accent:#1f6fd1; --accent-ink:#ffffff; --chip:#eef3fb; --good:#0b7a35;
+  --max:1080px; color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141413; --surface:#1d1d1b; --ink:#efeee9; --ink2:#a7a49c; --line:#2f2e2b;
+  --accent:#5b9cf0; --accent-ink:#0c1a2c; --chip:#1f2a3a; --good:#4cc27a; color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+header{padding:28px 0 0}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+nav .name{font-weight:700;letter-spacing:.2px;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--ink2);text-decoration:none;font-size:15px}
+nav ul a:hover{color:var(--ink)}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.1;margin:0 0 18px;letter-spacing:-.5px;max-width:16ch}
+.hero p{font-size:clamp(17px,2vw,20px);color:var(--ink2);max-width:58ch;margin:0 0 26px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:8px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.2px}
+.lead{color:var(--ink2);margin:0 0 26px;max-width:62ch}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--ink2);font-size:15px}
+.case{display:flex;flex-direction:column;gap:10px}
+.case img{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#fff}
+.stat{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.stat b{font-size:26px;letter-spacing:-.3px}
+.stat span{color:var(--ink2);font-size:14px}
+.arrow{color:var(--good);font-weight:700}
+.tag{display:inline-block;background:var(--chip);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:12.5px;margin:0 6px 6px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 56px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:14px}
+.note{font-size:13.5px;color:var(--ink2)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.email{font-size:20px;font-weight:600;user-select:all}
+footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:520px){.btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav>
+    <a class="name" href="#">Rhine</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#how">How I work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<div class="wrap hero">
+  <h1>I tune AI to do one job for your business.</h1>
+  <p>Privately, on hardware you own, and with numbers that show how well it does that job before and after. Based in Knoxville, TN.</p>
+  <a class="btn" href="#contact">Tell me about your task</a><a class="btn ghost" href="#work">See the results</a>
+</div>
+
+<section id="services"><div class="wrap">
+  <h2>What I build</h2>
+  <p class="lead">Small, focused AI that takes a repetitive job off your plate.</p>
+  <div class="grid">
+    <div class="card"><h3>Custom AI agents</h3><p>An assistant that uses your tools and files to finish a task from start to end: sorting email, filling a spreadsheet, drafting tickets. It can only do what you allow.</p></div>
+    <div class="card"><h3>Task tuning</h3><p>I take an open model and tune its instructions or its weights for your one task, then test it on examples it has never seen, so you know what you're getting.</p></div>
+    <div class="card"><h3>Private local setups</h3><p>Everything runs on a computer you own. Your documents and emails stay in the building, and there's no per-message cloud bill.</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Results</h2>
+  <p class="lead">Every number below comes from test examples the AI never saw while it was being tuned. The three demos use made-up sample data, so you can rerun them yourself.</p>
+  <div class="grid">
+    <div class="card case">
+    <a href="https://github.com/rhinerad/Home-SOC-"><img src="https://raw.githubusercontent.com/rhinerad/Home-SOC-/main/visuals/homesoc-00-overview.png" alt="HomeSOC: AI that reads security alerts results chart" loading="lazy"></a>
+    <h3><a href="https://github.com/rhinerad/Home-SOC-">HomeSOC: AI that reads security alerts</a></h3><p>A home security operations center where local AI triages alerts and drafts tickets, and every rule change it proposes goes through code checks and my sign-off.</p>
+    <div class="stat"><b>26% <span class="arrow">&rarr;</span> 72%</b><span>correct verdicts on 117 held-out alerts</span></div>
+    <div class="stat"><b>45% <span class="arrow">&rarr;</span> 0.4%</b><span>bad rule changes approved by the AI reviewers</span></div>
+    <div><span class="tag">cybersecurity</span><span class="tag">Wazuh</span><span class="tag">LoRA</span><span class="tag">DSPy</span></div>
+    </div>
+    <div class="card case">
+    <a href="https://github.com/rhinerad/ai-email-triage-demo"><img src="img/ai-email-triage-demo.png" alt="Front-desk email triage (demo) results chart" loading="lazy"></a>
+    <h3><a href="https://github.com/rhinerad/ai-email-triage-demo">Front-desk email triage (demo)</a></h3><p>Sorts a plumbing company&#x27;s inbox into urgent jobs, quotes, billing and spam, and drafts each reply. A small model that runs on an office PC.</p>
+    <div class="stat"><b>65% <span class="arrow">&rarr;</span> 83.8%</b><span>emails sorted into the right pile, after fine-tuning</span></div>
+    <div class="stat"><b>13.3% <span class="arrow">&rarr;</span> 81.7%</b><span>reply drafts ready to send, after fine-tuning</span></div>
+    <div><span class="tag">sample data</span><span class="tag">DSPy GEPA</span><span class="tag">LoRA</span></div>
+    </div>
+    <div class="card case">
+    <a href="https://github.com/rhinerad/ai-document-extractor-demo"><img src="img/ai-document-extractor-demo.png" alt="Invoice and work-order extractor (demo) results chart" loading="lazy"></a>
+    <h3><a href="https://github.com/rhinerad/ai-document-extractor-demo">Invoice and work-order extractor (demo)</a></h3><p>Turns PDF invoices and work orders into clean spreadsheet rows: number, date, customer, address, PO and totals.</p>
+    <div class="stat"><b>95.1% <span class="arrow">&rarr;</span> 99.9%</b><span>fields filled in correctly, after fine-tuning</span></div>
+    <div class="stat"><b>68.8% <span class="arrow">&rarr;</span> 98.8%</b><span>documents with every field right, after fine-tuning</span></div>
+    <div><span class="tag">sample data</span><span class="tag">PDF</span><span class="tag">LoRA</span></div>
+    </div>
+    <div class="card case">
+    <a href="https://github.com/rhinerad/soc-ticket-assistant"><img src="img/soc-ticket-assistant.png" alt="SOC ticket assistant (demo) results chart" loading="lazy"></a>
+    <h3><a href="https://github.com/rhinerad/soc-ticket-assistant">SOC ticket assistant (demo)</a></h3><p>Turns security alerts into plain-English tickets with a verdict, severity and ATT&amp;CK technique. Here the measurements said the small model wasn&#x27;t enough, so the answer is a 14B model, still on one PC.</p>
+    <div class="stat"><b>30% <span class="arrow">&rarr;</span> 53.8%</b><span>right verdict from the small model after fine-tuning: not enough</span></div>
+    <div class="stat"><b>93.8%</b><span>right verdict from the 14B model, with 0 of 22 attacks called harmless</span></div>
+    <div><span class="tag">sample data</span><span class="tag">Wazuh</span><span class="tag">ATT&amp;CK</span></div>
+    </div>
+    <div class="card case">
+    <a href="https://github.com/rhinerad/local-agent-core"><img src="https://raw.githubusercontent.com/rhinerad/local-agent-core/main/docs/visuals/local-agent-architecture.png" alt="local-agent-core: a private AI assistant results chart" loading="lazy"></a>
+    <h3><a href="https://github.com/rhinerad/local-agent-core">local-agent-core: a private AI assistant</a></h3><p>The assistant I run on my own PC: tool use, file work and ComfyUI, with safety gates so it can only do what I allow.</p>
+    <div class="stat"><b>89</b><span>tests on the safety modules, passing on any OS</span></div>
+    <div><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">AI safety</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How I work</h2>
+  <p class="lead">The same four steps for every job.</p>
+  <ol class="steps">
+    <li><b>Collect real examples.</b> A few hundred of your emails, forms or tickets, with the right answer for each.</li>
+    <li><b>Measure first.</b> Score an off-the-shelf model on examples set aside for testing, before any tuning.</li>
+    <li><b>Tune and measure again.</b> Tune the prompt or the model itself, then score it on the same untouched test set.</li>
+    <li><b>Keep it on a short leash.</b> Read-only access where possible, code checks on every answer, and a person signs off on anything that changes something.</li>
+  </ol>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p class="lead">Before this I spent four years as a special-education teacher's assistant and years as a radio DJ, and I'm classically trained in voice. That's why I explain things in plain English. I work in Python, run my own home security lab, and build the local AI agent I use on my own PC. I'm studying education at WGU.</p>
+  <p><a href="https://github.com/rhinerad">github.com/rhinerad</a></p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p class="lead">Tell me the one task you wish a computer would just handle. I'll tell you honestly whether AI is a good fit for it.</p>
+  <div class="contact">
+    <span class="email">rhineduran@gmail.com</span>
+    <a class="btn" href="mailto:rhineduran@gmail.com?subject=An%20AI%20task%20for%20my%20business">Email me</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Rhine · Knoxville, TN · No trackers or cookies on this page.</div></footer>
+</body>
+</html>
