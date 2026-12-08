@@ -3,70 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rhine · Private AI, tuned for one job</title>
-<meta name="description" content="I tune AI to do one specific job for your business, privately, and show you the numbers. Knoxville, TN.">
-<meta property="og:title" content="Rhine · Private AI, tuned for one job">
-<meta property="og:description" content="Custom AI agents, task tuning and private local setups for small businesses. Before-and-after numbers for every project.">
-<meta property="og:image" content="https://rhinerad.github.io/social.png">
-<meta name="twitter:card" content="summary_large_image">
-<style>
-:root{
-  --bg:#fbfaf7; --surface:#ffffff; --ink:#1b1b1a; --ink2:#5d5b56; --line:#e7e4dd;
-  --accent:#1f6fd1; --accent-ink:#ffffff; --chip:#eef3fb; --good:#0b7a35;
-  --max:1080px; color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#141413; --surface:#1d1d1b; --ink:#efeee9; --ink2:#a7a49c; --line:#2f2e2b;
-  --accent:#5b9cf0; --accent-ink:#0c1a2c; --chip:#1f2a3a; --good:#4cc27a; color-scheme:dark;
-}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent)}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-header{padding:28px 0 0}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-nav .name{font-weight:700;letter-spacing:.2px;color:var(--ink);text-decoration:none}
-nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{color:var(--ink2);text-decoration:none;font-size:15px}
-nav ul a:hover{color:var(--ink)}
-.hero{padding:64px 0 40px}
-.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.1;margin:0 0 18px;letter-spacing:-.5px;max-width:16ch}
-.hero p{font-size:clamp(17px,2vw,20px);color:var(--ink2);max-width:58ch;margin:0 0 26px}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:8px}
-section{padding:44px 0;border-top:1px solid var(--line)}
-h2{font-size:26px;margin:0 0 8px;letter-spacing:-.2px}
-.lead{color:var(--ink2);margin:0 0 26px;max-width:62ch}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--ink2);font-size:15px}
-.case{display:flex;flex-direction:column;gap:10px}
-.case img{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#fff}
-.stat{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.stat b{font-size:26px;letter-spacing:-.3px}
-.stat span{color:var(--ink2);font-size:14px}
-.arrow{color:var(--good);font-weight:700}
-.tag{display:inline-block;background:var(--chip);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:12.5px;margin:0 6px 6px 0}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 56px;position:relative}
-.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:14px}
-.note{font-size:13.5px;color:var(--ink2)}
-.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.email{font-size:20px;font-weight:600;user-select:all}
-footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid var(--line)}
-@media (max-width:520px){.btn.ghost{margin:10px 0 0}}
-</style>
+<title>Rhine · AI assistants for Knoxville offices</title>
+<meta name="description" content="I set up AI assistants for Knoxville offices of 10 to 100 people, in the cloud or on a computer in your building, and keep them working. See one sample insurance agency, four jobs, and what a person still checks.">
+<meta property="og:title" content="Rhine · AI assistants for Knoxville offices">
+<meta property="og:description" content="One sample insurance agency, four jobs the assistant handles, what a person still checks, and the report the owner gets each month.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="wrap">
   <nav>
     <a class="name" href="#">Rhine</a>
     <ul>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#how">How I work</a></li>
+      <li><a href="#office">The office</a></li>
+      <li><a href="#wrong">When it's wrong</a></li>
+      <li><a href="#cloud">Cloud or local</a></li>
+      <li><a href="#how">How it works</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -74,38 +25,55 @@ footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid
 
 <main>
 <div class="wrap hero">
-  <h1>I tune AI to do one job for your business.</h1>
-  <p>Privately, on hardware you own, and with numbers that show how well it does that job before and after. Based in Knoxville, TN.</p>
-  <a class="btn" href="#contact">Tell me about your task</a><a class="btn ghost" href="#work">See the results</a>
+  <h1>AI assistants for Knoxville offices, set up and kept working.</h1>
+  <p>I put AI to work on the paperwork, inbox and questions of offices with 10 to 100 people, starting with insurance agencies and small law firms. It can run in the cloud or on a computer in your building, and a person stays in charge.</p>
+  <a class="btn" href="#office">See it in one office</a><a class="btn ghost" href="#contact">Get in touch</a>
 </div>
 
-<section id="services"><div class="wrap">
-  <h2>What I build</h2>
-  <p class="lead">Small, focused AI that takes a repetitive job off your plate.</p>
+<section id="office"><div class="wrap">
+  <h2>One office, four jobs</h2>
+  <p class="lead">{{OFFICE_INTRO}}</p>
   <div class="grid">
-    <div class="card"><h3>Custom AI agents</h3><p>An assistant that uses your tools and files to finish a task from start to end: sorting email, filling a spreadsheet, drafting tickets. It can only do what you allow.</p></div>
-    <div class="card"><h3>Task tuning</h3><p>I take an open model and tune its instructions or its weights for your one task, then test it on examples it has never seen, so you know what you're getting.</p></div>
-    <div class="card"><h3>Private local setups</h3><p>Everything runs on a computer you own. Your documents and emails stay in the building, and there's no per-message cloud bill.</p></div>
+    {{TILES}}
+  </div>
+  <p class="note">{{OFFICE_NOTE}}</p>
+</div></section>
+
+<section id="wrong"><div class="wrap">
+  <h2>What happens when the AI is wrong</h2>
+  <p class="lead">It will be wrong sometimes. Each assistant is built so that a mistake gets caught by a person, or can't do harm, before it reaches a client. These screenshots are from the recordings of the four demos.</p>
+  <div class="grid">
+    {{WRONG}}
   </div>
 </div></section>
 
-<section id="work"><div class="wrap">
-  <h2>Results</h2>
-  <p class="lead">Every number below comes from test examples the AI never saw while it was being tuned. The three demos use made-up sample data, so you can rerun them yourself.</p>
+<section id="cloud"><div class="wrap">
+  <h2>Cloud or in your building</h2>
+  <p class="lead">{{CLOUD_LEAD}}</p>
   <div class="grid">
-    {{CASE_CARDS}}
+    {{CLOUD}}
   </div>
+  <p class="note">{{CLOUD_NOTE}}</p>
 </div></section>
 
 <section id="how"><div class="wrap">
-  <h2>How I work</h2>
-  <p class="lead">The same four steps for every job.</p>
+  <h2>How working together goes</h2>
+  <p class="lead">One job at a time, measured before and after on your own examples. You decide at each step whether to go on.</p>
   <ol class="steps">
-    <li><b>Collect real examples.</b> A few hundred of your emails, forms or tickets, with the right answer for each.</li>
-    <li><b>Measure first.</b> Score an off-the-shelf model on examples set aside for testing, before any tuning.</li>
-    <li><b>Tune and measure again.</b> Tune the prompt or the model itself, then score it on the same untouched test set.</li>
-    <li><b>Keep it on a short leash.</b> Read-only access where possible, code checks on every answer, and a person signs off on anything that changes something.</li>
+    <li><b>Free call.</b> You tell me which job eats your staff's time. I tell you honestly whether AI is a good fit for it.</li>
+    <li><b>Paid audit.</b> We pick one workflow, measure how it runs today, and agree in writing what "worked" will mean.</li>
+    <li><b>Fixed-price build.</b> I build it on your accounts or your machine, test it on examples it has never seen, and your staff try it with a review step.</li>
+    <li><b>Monthly plan.</b> I watch it, test every model change before it goes live, and send a one-page report each month.</li>
   </ol>
+  <p class="note">A demo can't tell you how it will do on your paperwork; a short pilot on your own documents can. No results are promised in advance.</p>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>More work</h2>
+  <p class="lead">Earlier projects, for readers who want the technical detail.</p>
+  <div class="grid">
+    {{MORE_WORK}}
+  </div>
 </div></section>
 
 <section id="about"><div class="wrap">
@@ -119,11 +87,11 @@ footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid
   <p class="lead">Tell me the one task you wish a computer would just handle. I'll tell you honestly whether AI is a good fit for it.</p>
   <div class="contact">
     <span class="email">rhineduran@gmail.com</span>
-    <a class="btn" href="mailto:rhineduran@gmail.com?subject=An%20AI%20task%20for%20my%20business">Email me</a>
+    <a class="btn" href="mailto:rhineduran@gmail.com?subject=An%20AI%20task%20for%20my%20office">Email me</a>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap">Rhine · Knoxville, TN · No trackers or cookies on this page.</div></footer>
+<footer><div class="wrap">Rhine · Knoxville, TN · All office data on this site is invented sample data. No trackers or cookies on this site.</div></footer>
 </body>
 </html>
