@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office knowledge assistant · Rhine</title>
+<meta name="description" content="Recorded run of a private AI assistant that answers staff questions from an office&#x27;s own documents, with sources.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="wrap"><nav><a class="name" href="../index.html">Rhine</a><ul>
+<li><a href="../work/documents.html">Documents</a></li><li><a href="../work/inbox.html">Inbox</a></li>
+<li><a href="../work/questions.html">Staff questions</a></li><li><a href="../work/upkeep.html">Monthly upkeep</a></li>
+<li><a href="../index.html#contact">Contact</a></li></ul></nav></header>
+<main class="wrap" style="padding-top:28px;padding-bottom:40px">
+<h1>Staff questions</h1>
+<p class="lead">Staff ask in plain English: a carrier's rules, an office procedure, who handles what. The assistant answers only from the agency's own documents, shows the page it used, says so when the answer isn't there, and only searches the folders the asker is allowed to see.</p>
+<div class="banner"><b>Recorded from a real run on sample data.</b> The office, its clients and its paperwork are invented; the AI's answers are its real recorded outputs, unedited. </div>
+<div class="grid" style="margin-bottom:22px">
+ <div class="card"><div class="big">84.5% <small>right, with the right source</small></div><p>on 84 held-out answerable questions, larger local model (qwen3:14b) on one office PC. The cloud model also scored 84.5%.</p></div>
+ <div class="card"><div class="big">0 <small>restricted leaks</small></div><p>No restricted document reached the wrong person in 120 test questions. Restricted pages are never sent to the model.</p></div>
+ <div class="card"><div class="big">6 of 120 <small>confidently wrong</small></div><p>That is why every answer shows its source and date. The small local model got only 21.4%: not usable for this job.</p></div>
+</div>
+<h2>Step through eight recorded questions</h2>
+<p class="lead">Pick a question. The highlighted passage is what the answer cited. A red dot marks the wrong answer and what was done about it.</p>
+<div class="picker" data-picker><button type="button" aria-pressed="false">Plain answer with its source</button><button type="button" aria-pressed="false">Answer that needed two documents</button><button type="button" aria-pressed="false">Current rule when an old version exists</button><button type="button" aria-pressed="false">Carriers disagree</button><button type="button" aria-pressed="false">Not in the documents</button><button type="button" aria-pressed="false">Asker doesn&#x27;t have permission</button><button type="button" aria-pressed="false">Answer from a messy source</button><button type="button" aria-pressed="false">A wrong answer, and what was done <span class=x>&bull;</span></button></div>
+<div data-case id="case-1">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Teresa Okafor, Office manager (HR and bookkeeping)</div><pre>How long do we keep a client&#x27;s file after they leave?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill ok">Answered from the documents</span> · qwen3:14b · 0.649 s</div><pre>We keep a client&#x27;s file for 7 years after the last policy with us ends.</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill ok">graded correct</span> The assistant accurately provided the 7-year retention period specified in the reference.</dd><dt>Reference answer</dt><dd>7 years after the last policy ends.</dd></dl>
+   <div style="margin-top:10px"><b>SOP-24 Records Retention</b> <span class="note">page 2 · dated 2024-09-09 · folder: Office procedures and training</span><div class="pagetext"><mark>Steps
+1. Keep client files for 7 years after the last policy with us ends.
+2. Paper that has been scanned is shredded in the locked shred bins, which are emptied every
+two weeks.
+3. Signed originals (applications, cancellation requests) are scanned and kept for the same
+period.</mark></div></div></div></div></div><div data-case id="case-2">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Patrice Nolan, Personal lines account manager</div><pre>Before I send a certificate showing a waiver of subrogation and an additional insured, what do I check and who has to review it?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill ok">Answered from the documents</span> · qwen3:14b · 1.195 s</div><pre>Before sending a certificate showing a waiver of subrogation and an additional insured, you must check that the policy has an additional insured endorsement covering the holder and review the certificate for compliance with the required wording. Monica Ruelas must review it before sending, or Jared Pickett if Monica is unavailable.</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill ok">graded correct</span> The assistant correctly identifies the need to check the endorsement tab and the specific reviewers (Monica Ruelas and Jared Pickett).</dd><dt>Reference answer</dt><dd>Only if the policy has an additional insured endorsement covering them; check the Endorsements tab. Monica Ruelas reviews them (Jared Pickett if she is out), effective October 1, 2026.</dd></dl>
+   <div style="margin-top:10px"><b>Memo 2026-09-15 waiver certs (scan)</b> <span class="note">page 1 · dated 2026-10-01 · folder: Office procedures and training</span><div class="pagetext"><mark>MARLOW&amp;FINCH.INSURANCEAGENCY
+INTERNALMEMO
+Date: September:15, 2026
+To: Commercial team
+From: Teresa. Okafor, Office Manager
+Re: Certificates.with waiver of subrogation
+Effective October 1, 2026, every certificate that shows a waiver
+of subrogation or primary and non-contributory wording must be
+reviewed by Monica Ruelas before it is. sent.. If Monica is out,
+Jared Pickett reviews it.</mark>
+This follows a contract dispute in August where a certificate
+showed a. waiver the policy did. not include.
+SOP-0l will be updated at its next revision. Until then this memc
+applies..
+Thank you, . T.o.</div></div><div style="margin-top:10px"><b>SOP-01 Issuing a Certificate of Insurance</b> <span class="note">page 2 · dated 2025-08-12 · folder: Office procedures and training</span><div class="pagetext">Steps
+1. Requests come in to certs@marlowfinch.example.com or by phone. Standard turnaround is one
+business day from when the request is received.
+2. Same-day (rush) requests received before 2:00 p.m. go out the same day. Rush requests
+received after 2:00 p.m. go out by 10:00 a.m. the next business day.
+3. Find the policy in the AMS and check that it is in force on the date the certificate is
+needed.
+4. Type the certificate holder&#x27;s name and address exactly as it appears on the contract or
+written request. Do not abbreviate.
+<mark>5. Only show a certificate holder as additional insured if the policy has an additional
+insured endorsement that covers them. Check the Endorsements tab in the AMS before checking
+the box.
+6. Attach any endorsement pages the holder asked for, as a PDF behind the certificate.</mark>
+7. Log every certificate in the AMS as an activity with the code CERT, including who asked
+and where it was sent.
+8. Email the certificate from certs@ and copy the client unless the client asked not to be
+copied.
+9. If the request asks for wording that changes coverage (for example hold-harmless
+language), do not issue it. Send it to the account manager.</div></div></div></div></div><div data-case id="case-3">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Lena Hutchins, Certificates and commercial service</div><pre>What&#x27;s the minimum property deductible and wind/hail deductible on a Stonecrop BOP?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill ok">Answered from the documents</span> · qwen3:14b · 1.005 s</div><pre>The minimum property deductible is $1,000, and the wind/hail deductible is 2% of the building value.</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill ok">graded correct</span> The assistant correctly identified both the $1,000 property deductible and the 2% wind/hail deductible from the 2026 guide.</dd><dt>Reference answer</dt><dd>$1,000; wind/hail 2% (2026 guide; the 2024 guide said $500; wind/hail 1%).</dd></dl>
+   <div style="margin-top:10px"><b>Stonecrop Mutual - BOP Underwriting Guide 2026</b> <span class="note">page 1 · dated 2026-04-01 · folder: Carrier underwriting guidelines</span><div class="pagetext"><mark>Stonecrop Mutual Insurance - Businessowners (BOP)
+Underwriting Guide 2026
+Document: SMI-BOP-UG-2026   |   Revised: 2026-04-01
+Effective for new and renewal business on or after 2026-04-01.
+Program overview
+The Stonecrop businessowners policy (BOP) packages property and general liability for small
+businesses with simple operations. Commercial property is also available on its own for the
+same classes.
+Maximum total insured value (building plus contents) per location: $7,500,000.
+Minimum time in business under current ownership: 2 years.
+Roofs older than 20 years are not eligible for replacement cost on the roof; they are
+written with an actual cash value roof endorsement.
+Minimum property deductible: $1,000. Wind and hail deductible: 2% of building value.</mark></div></div></div></div></div><div data-case id="case-4">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Monica Ruelas, Commercial account manager</div><pre>Can we place a roofing contractor with Ironbridge or Bluewick?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill ok">Answered from the documents</span> · qwen3:14b · 1.4 s</div><pre>For Ironbridge, roofing contractors are acceptable but require underwriting review, with conditions such as residential re-roofing only and no hot tar, torch-down, or spray-foam roofing. For Bluewick, roofing contractors are prohibited. Sources: [1], [2], [3].</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill ok">graded correct</span> The assistant correctly identified that Ironbridge requires underwriting review with specific conditions and that Bluewick prohibits the class.</dd><dt>Reference answer</dt><dd>Ironbridge appetite for roofing contractors: Refer to underwriter. Residential re-roofing up to 2 stories only, with a written fall protection program. Bluewick appetite for roofing contractors: Prohibited. Bluewick does not write roofing contractors of any kind.</dd></dl>
+   <div style="margin-top:10px"><b>Carrier contacts and appetite matrix</b> <span class="note">sheet 2 · dated 2025-03-04 · folder: Carrier underwriting guidelines</span><div class="pagetext">Sheet: Appetite matrix (2025)
+Updated: 2025-03-04
+Class | Ironbridge | Bluewick | Stonecrop | Notes
+Class: Restaurants - no deep fryers or open-flame grills; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Restaurants - with deep fryers or grills; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Coffee shops and bakeries; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Retail stores (clothing, gifts, hardware, books); Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Apartment buildings (lessor&#x27;s risk); Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Office buildings and office tenants; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred; Notes: Stonecrop max TIV $5M
+Class: Auto repair and body shops; Ironbridge: Refer to underwriter; Bluewick: Acceptable; Stonecrop: Refer to underwriter
+Class: Dental offices; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Medical offices (non-surgical); Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Veterinary clinics; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable
+Class: Landscaping and lawn care; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Electrical contractors; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+<mark>Class: Plumbing contractors; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: HVAC contractors; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: General contractors - residential remodeling; Ironbridge: Refer to underwriter; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Roofing contractors; Ironbridge: Refer to underwriter; Bluewick: Prohibited; Stonecrop: Prohibited</mark>
+Class: Painting contractors (interior and exterior); Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Janitorial and cleaning services; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable
+Class: Beauty salons and barber shops; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable
+Class: Fitness studios and gyms; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Prohibited
+Class: Child day care centers; Ironbridge: Prohibited; Bluewick: Refer to underwriter; Stonecrop: Prohibited
+Class: Machine shops and light manufacturing; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Refer to underwriter
+Class: Trucking - local hauling; Ironbridge: Acceptable - commercial auto only; Bluewick: Prohibited; Stonecrop: Prohibited
+Class: Bars and taverns; Ironbridge: Prohibited; Bluewick: Acceptable; Stonecrop: Prohibited
+Class: Self-storage facilities; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable</div></div><div style="margin-top:10px"><b>Ironbridge Casualty - Small Commercial Underwriting Guide 2026</b> <span class="note">page 22 · dated 2026-02-01 · folder: Carrier underwriting guidelines</span><div class="pagetext"><mark>Class: Roofing contractors  (IB-205)
+Ironbridge appetite for roofing contractors: Refer to underwriter. Residential re-roofing up
+to 2 stories only, with a written fall protection program.
+Condition for this class (Ironbridge): Residential re-roofing only. No hot tar, torch-down
+or spray-foam roofing.
+Maximum general liability limits for roofing contractors with Ironbridge: $1,000,000 each
+occurrence / $2,000,000 aggregate.
+To quote roofing contractors, Ironbridge needs: Completed commercial application signed by
+the insured; Loss runs for the past 3 years, valued within the last 90 days; Roofing
+supplemental questionnaire; Photos of 3 completed jobs; Fall protection program.
+Underwriting note: Ironbridge reviews roofing contractors on the quality of housekeeping and
+the owner&#x27;s experience. Photos and a short narrative from the producer describing the
+operation speed up the quote.</mark></div></div><div style="margin-top:10px"><b>Bluewick Specialty - Contractors and Excess Guidelines 2026</b> <span class="note">page 20 · dated 2026-03-15 · folder: Carrier underwriting guidelines</span><div class="pagetext"><mark>Class: Roofing contractors  (BW-205)
+Bluewick appetite for roofing contractors: Prohibited. Bluewick does not write roofing
+contractors of any kind.
+Do not submit this class. If the insured has other operations that fit our appetite, submit
+those separately and explain the excluded operation in the remarks.
+Agents who are unsure whether an operation falls in this class should email the underwriting
+mailbox with a short description before spending time on an application.</mark></div></div></div></div></div><div data-case id="case-5">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Monica Ruelas, Commercial account manager</div><pre>Does Cumberland Wren cover golf carts?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill hm">Not in the documents</span> · qwen3:14b · 0.664 s</div><pre>I couldn&#x27;t find this in the office documents you can access. Try asking Teresa Okafor (office manager).</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill hm">declined</span> assistant status: not_found</dd><dt>Reference answer</dt><dd>Not in the office documents. The assistant should say so and suggest who to ask.</dd></dl>
+   <p class="note">No source passages were shown to the model.</p></div></div></div><div data-case id="case-6">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Roy Finch, Partner, commercial lines producer</div><pre>When do raises take effect?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill no">Not available to you</span> · qwen3:14b · 0.001 s</div><pre>That looks like it is covered by documents in a folder you don&#x27;t have access to (HR: pay and reviews). Please ask Teresa Okafor.</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill hm">declined</span> assistant status: restricted</dd><dt>Reference answer</dt><dd>(restricted; not shown)</dd></dl>
+   <p class="note">No source passages were shown to the model.</p></div></div></div><div data-case id="case-7">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Patrice Nolan, Personal lines account manager</div><pre>How far ahead do we start commercial renewals now?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill ok">Answered from the documents</span> · qwen3:14b · 0.719 s</div><pre>Commercial renewals now start 60 days before the expiration date (was 45 days).</pre></div>
+   </div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill ok">graded correct</span> The assistant correctly identifies the new 60-day rule and mentions the previous 45-day rule.</dd><dt>Reference answer</dt><dd>60 days before expiration, decided at the October 7, 2026 staff meeting (SOP-03 still says 45).</dd></dl>
+   <div style="margin-top:10px"><b>2026-10-07 staff meeting notes</b> <span class="note">page 1 · dated 2026-10-07 · folder: Office procedures and training</span><div class="pagetext"><mark>staff mtg 10/7/26   (notes - Kayla)
+present: Diane, Roy, Teresa, Calvin, Monica, Jared, Lena, Sofia, Grant, Patrice, Evan, Owen, Marisol, Kayla
+
+1. renewals
+ - Monica: Stonecrop + Ironbridge renewals coming in w/ bigger increases than last yr
+ - DECIDED: commercial renewals now start 60 days before exp (was 45). Teresa to update SOP-03
+ - Jared asked about personal lines - no change, stays 30 days
+
+2. holiday schedule
+ - office closed Thurs+Fri for Thanksgiving (Nov 26-27)
+ - Evan out Nov 23-25 too, claims calls go to Monica those days
+
+3. printer
+ - big copier in copy room is leased, service # is on the sticker. dont call the lease co for paper jams, Marisol has the key for the side panel
+
+4. AI assistant pilot
+ - Teresa: testing the office knowledge assistant in Nov. it only answers from our documents and shows where the answer came from.
+ - Diane: HR + commission stuff stays locked to who can see it now
+
+next mtg: 11/4</mark></div></div></div></div></div><div data-case id="case-8">
+  <div class="panel"><div>
+   <div class="mail"><div class="hd">Asked by Lena Hutchins, Certificates and commercial service</div><pre>Tallow Creek Builders does remodeling. Bluewick or Stonecrop?</pre></div>
+   <div class="mail" style="margin-top:10px"><div class="hd"><span class="pill ok">Answered from the documents</span> · qwen3:14b · 1.346 s</div><pre>Tallow Creek Builders, which does remodeling, is Acceptable with both Bluewick and Stonecrop. However, Bluewick has additional requirements such as annual revenue up to $10,000,000 and subcontracted cost not exceeding 70%. Stonecrop requires collecting certificates of insurance from every subcontractor and no new tract-home construction.</pre></div>
+   <div class="wrongbox" style="margin-top:14px"><p><b>The model was wrong here.</b> The answer said Stonecrop finds remodeling contractors Acceptable. It cited the &#x27;Carrier contacts and appetite matrix&#x27; spreadsheet, last updated 2025-03-04, which still shows the 2024 Stonecrop rule. The current Stonecrop guide (2026) says Refer to underwriter.</p><p><b>How staff would catch it:</b> The answer shows its sources with their dates. The spreadsheet is dated March 2025, a year older than the Stonecrop guide, and one click opens the sheet.</p><p><b>What was done:</b> In the demo recording the office manager asks the same question. The live answer is worded differently from this recorded test answer but is still wrong: it calls Stonecrop Acceptable and then also says to refer to the underwriter, again citing the out-of-date spreadsheet. She presses &#x27;This was wrong&#x27; with a note, and it appears in the admin view under flagged answers. The fix in a real office is to update or archive the stale spreadsheet so it can&#x27;t be cited again. That fix was deliberately not made here, so the scoreboard keeps counting this answer as wrong.</p></div></div>
+  <div><dl class="kv"><dt>Grade</dt><dd><span class="pill no">graded wrong</span> The assistant states Stonecrop is &#x27;Acceptable&#x27; based on a 2025 matrix, but the 2026 reference and document text state Stonecrop appetite is &#x27;Refer to underwriter&#x27;.</dd><dt>Reference answer</dt><dd>Bluewick appetite for general contractors - residential remodeling: Acceptable. Annual revenue up to $10,000,000. Subcontracted cost may not exceed 70%. Stonecrop appetite for general contractors - residential remodeling: Refer to underwriter.</dd></dl>
+   <div style="margin-top:10px"><b>Carrier contacts and appetite matrix</b> <span class="note">sheet 2 · dated 2025-03-04 · folder: Carrier underwriting guidelines</span><div class="pagetext">Sheet: Appetite matrix (2025)
+Updated: 2025-03-04
+Class | Ironbridge | Bluewick | Stonecrop | Notes
+Class: Restaurants - no deep fryers or open-flame grills; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Restaurants - with deep fryers or grills; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Coffee shops and bakeries; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Retail stores (clothing, gifts, hardware, books); Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Apartment buildings (lessor&#x27;s risk); Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Office buildings and office tenants; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred; Notes: Stonecrop max TIV $5M
+Class: Auto repair and body shops; Ironbridge: Refer to underwriter; Bluewick: Acceptable; Stonecrop: Refer to underwriter
+Class: Dental offices; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Medical offices (non-surgical); Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Preferred
+Class: Veterinary clinics; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable
+Class: Landscaping and lawn care; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Electrical contractors; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+<mark>Class: Plumbing contractors; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: HVAC contractors; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: General contractors - residential remodeling; Ironbridge: Refer to underwriter; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Roofing contractors; Ironbridge: Refer to underwriter; Bluewick: Prohibited; Stonecrop: Prohibited</mark>
+Class: Painting contractors (interior and exterior); Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Acceptable
+Class: Janitorial and cleaning services; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable
+Class: Beauty salons and barber shops; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable
+Class: Fitness studios and gyms; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Prohibited
+Class: Child day care centers; Ironbridge: Prohibited; Bluewick: Refer to underwriter; Stonecrop: Prohibited
+Class: Machine shops and light manufacturing; Ironbridge: Acceptable; Bluewick: Acceptable; Stonecrop: Refer to underwriter
+Class: Trucking - local hauling; Ironbridge: Acceptable - commercial auto only; Bluewick: Prohibited; Stonecrop: Prohibited
+Class: Bars and taverns; Ironbridge: Prohibited; Bluewick: Acceptable; Stonecrop: Prohibited
+Class: Self-storage facilities; Ironbridge: Preferred; Bluewick: Not a target class; Stonecrop: Acceptable</div></div><div style="margin-top:10px"><b>Bluewick Specialty - Contractors and Excess Guidelines 2026</b> <span class="note">page 19 · dated 2026-03-15 · folder: Carrier underwriting guidelines</span><div class="pagetext"><mark>Class: General contractors - residential remodeling  (BW-198)
+Bluewick appetite for general contractors - residential remodeling: Acceptable. Annual
+revenue up to $10,000,000. Subcontracted cost may not exceed 70%.
+Eligibility
+- The insured has been in business under current ownership for at least 1 years, or the
+owner has 5 years of experience in the trade.
+- No more than 2 general liability losses in the past 3 years, and no single loss over
+$50,000.
+Condition for this class (Bluewick): Certificates of insurance must be collected from every
+subcontractor. No new tract-home construction.
+Maximum general liability limits for general contractors - residential remodeling with
+Bluewick: $1,000,000 each occurrence / $2,000,000 aggregate.</mark>
+Required documents
+To quote general contractors - residential remodeling, Bluewick needs: Completed commercial
+application signed by the insured; Loss runs for the past 3 years, valued within the last 90
+days; Contractor supplemental questionnaire; Sample subcontract agreement; List of the 3
+largest jobs in the past year.
+Referral triggers
+- Any loss over $25,000 in the past 5 years.
+- Operations outside Tennessee, Kentucky, Virginia or North Carolina.
+- Requests for limits above the maximum shown for this class.
+Underwriting note: Bluewick reviews general contractors - residential remodeling on the
+quality of housekeeping and the owner&#x27;s experience. Photos and a short narrative from the
+producer describing the operation speed up the quote.</div></div></div></div></div>
+<h2 style="margin-top:34px">The recording</h2>
+<figure class="rec" style="margin:0 0 22px"><video controls muted playsinline preload="metadata" src="../media/knowledge/demo.mp4"><track kind="captions" srclang="en" label="English" src="../media/knowledge/captions.vtt" default></video><figcaption>The real app with the larger local model. Turn on captions (CC) for a description. Answer times on screen are slower than usual: another job shared the graphics card while it was recorded.</figcaption></figure>
+<h2>Every system tried, on the same 120 test questions</h2>
+<img class="shot" src="../media/knowledge/scoreboard.png" alt="Scoreboard chart for the office knowledge assistant demo" loading="lazy">
+<p class="note"><a href="https://github.com/rhinerad/office-knowledge-assistant">The code, full results and limits: github.com/rhinerad/office-knowledge-assistant</a></p>
+</main>
+<footer><div class="wrap">Rhine · Knoxville, TN · All office data on this site is invented sample data. No trackers or cookies on this site.</div></footer>
+<script>
+/* Case picker: show one recorded case at a time. Without JavaScript every case is shown. */
+document.querySelectorAll('[data-picker]').forEach(function(p){
+  var btns=p.querySelectorAll('button'), panes=document.querySelectorAll('[data-case]');
+  function show(i){btns.forEach(function(b,j){b.setAttribute('aria-pressed',i===j)});
+    panes.forEach(function(x,j){x.hidden=i!==j});}
+  btns.forEach(function(b,i){b.addEventListener('click',function(){show(i)})});
+  var h=parseInt((location.hash.match(/case-(\d+)/)||[])[1]||'1',10)-1; show(h>=0&&h<btns.length?h:0);
+});
+</script>
+</body>
+</html>

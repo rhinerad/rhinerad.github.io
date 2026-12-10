@@ -3,70 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rhine · Private AI, tuned for one job</title>
-<meta name="description" content="I tune AI to do one specific job for your business, privately, and show you the numbers. Knoxville, TN.">
-<meta property="og:title" content="Rhine · Private AI, tuned for one job">
-<meta property="og:description" content="Custom AI agents, task tuning and private local setups for small businesses. Before-and-after numbers for every project.">
-<meta property="og:image" content="https://rhinerad.github.io/social.png">
-<meta name="twitter:card" content="summary_large_image">
-<style>
-:root{
-  --bg:#fbfaf7; --surface:#ffffff; --ink:#1b1b1a; --ink2:#5d5b56; --line:#e7e4dd;
-  --accent:#1f6fd1; --accent-ink:#ffffff; --chip:#eef3fb; --good:#0b7a35;
-  --max:1080px; color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#141413; --surface:#1d1d1b; --ink:#efeee9; --ink2:#a7a49c; --line:#2f2e2b;
-  --accent:#5b9cf0; --accent-ink:#0c1a2c; --chip:#1f2a3a; --good:#4cc27a; color-scheme:dark;
-}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent)}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-header{padding:28px 0 0}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-nav .name{font-weight:700;letter-spacing:.2px;color:var(--ink);text-decoration:none}
-nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{color:var(--ink2);text-decoration:none;font-size:15px}
-nav ul a:hover{color:var(--ink)}
-.hero{padding:64px 0 40px}
-.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.1;margin:0 0 18px;letter-spacing:-.5px;max-width:16ch}
-.hero p{font-size:clamp(17px,2vw,20px);color:var(--ink2);max-width:58ch;margin:0 0 26px}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:8px}
-section{padding:44px 0;border-top:1px solid var(--line)}
-h2{font-size:26px;margin:0 0 8px;letter-spacing:-.2px}
-.lead{color:var(--ink2);margin:0 0 26px;max-width:62ch}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--ink2);font-size:15px}
-.case{display:flex;flex-direction:column;gap:10px}
-.case img{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#fff}
-.stat{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.stat b{font-size:26px;letter-spacing:-.3px}
-.stat span{color:var(--ink2);font-size:14px}
-.arrow{color:var(--good);font-weight:700}
-.tag{display:inline-block;background:var(--chip);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:12.5px;margin:0 6px 6px 0}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 56px;position:relative}
-.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:14px}
-.note{font-size:13.5px;color:var(--ink2)}
-.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.email{font-size:20px;font-weight:600;user-select:all}
-footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid var(--line)}
-@media (max-width:520px){.btn.ghost{margin:10px 0 0}}
-</style>
+<title>Rhine · AI assistants for Knoxville offices</title>
+<meta name="description" content="I set up AI assistants for Knoxville offices of 10 to 100 people, in the cloud or on a computer in your building, and keep them working. See one sample insurance agency, four jobs, and what a person still checks.">
+<meta property="og:title" content="Rhine · AI assistants for Knoxville offices">
+<meta property="og:description" content="One sample insurance agency, four jobs the assistant handles, what a person still checks, and the report the owner gets each month.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="wrap">
   <nav>
     <a class="name" href="#">Rhine</a>
     <ul>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#how">How I work</a></li>
+      <li><a href="#office">The office</a></li>
+      <li><a href="#wrong">When it's wrong</a></li>
+      <li><a href="#cloud">Cloud or local</a></li>
+      <li><a href="#how">How it works</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -74,32 +25,98 @@ footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid
 
 <main>
 <div class="wrap hero">
-  <h1>I tune AI to do one job for your business.</h1>
-  <p>Privately, on hardware you own, and with numbers that show how well it does that job before and after. Based in Knoxville, TN.</p>
-  <a class="btn" href="#contact">Tell me about your task</a><a class="btn ghost" href="#work">See the results</a>
+  <h1>AI assistants for Knoxville offices, set up and kept working.</h1>
+  <p>I put AI to work on the paperwork, inbox and questions of offices with 10 to 100 people, starting with insurance agencies and small law firms. It can run in the cloud or on a computer in your building, and a person stays in charge.</p>
+  <a class="btn" href="#office">See it in one office</a><a class="btn ghost" href="#contact">Get in touch</a>
 </div>
 
-<section id="services"><div class="wrap">
-  <h2>What I build</h2>
-  <p class="lead">Small, focused AI that takes a repetitive job off your plate.</p>
+<section id="office"><div class="wrap">
+  <h2>One office, four jobs</h2>
+  <p class="lead">Marlow &amp; Finch Insurance Agency is an invented 14-person independent agency in East Tennessee, selling commercial and personal lines. <span class="sample">SAMPLE DATA</span> Every document, email and staff question below is invented; every result is a real recorded run on that sample data, scored on test items the AI never saw while it was being tuned. Click a job to step through it.</p>
   <div class="grid">
-    <div class="card"><h3>Custom AI agents</h3><p>An assistant that uses your tools and files to finish a task from start to end: sorting email, filling a spreadsheet, drafting tickets. It can only do what you allow.</p></div>
-    <div class="card"><h3>Task tuning</h3><p>I take an open model and tune its instructions or its weights for your one task, then test it on examples it has never seen, so you know what you're getting.</p></div>
-    <div class="card"><h3>Private local setups</h3><p>Everything runs on a computer you own. Your documents and emails stay in the building, and there's no per-message cloud bill.</p></div>
+    <div class="card case">
+      <h3>Paperwork in, tracking sheet out</h3><p>Certificates, declarations pages and applications, as PDFs, office scans or phone photos, read into the agency&#x27;s tracking sheet. Expiring and low-limit certificates are flagged.</p>
+      <div class="big">0 <small>wrong fields got past review</small></div><p>in 162 test documents at the strict review setting, with a person checking 53% of fields. Before review, 84.6% of documents had every field right.</p>
+      <p class="checks">A person checks every field it is unsure of, and approves each document before it reaches the sheet.</p>
+      <a class="go" href="work/documents.html">Click through it &rarr;</a></div>
+    <div class="card case">
+      <h3>The shared inbox</h3><p>Sorts each email into a pile, saves a draft reply for a person to send, and alerts the claims advocate the moment a claim arrives.</p>
+      <div class="big">0 of 17 <small>claims missed</small></div><p>on 133 held-out sample emails. 55.3% of reply drafts were ready to send as written; the rest give staff a head start.</p>
+      <p class="checks">A person sends every reply. The assistant can label and save drafts, nothing else: it cannot send, forward or delete.</p>
+      <a class="go" href="work/inbox.html">Click through it &rarr;</a></div>
+    <div class="card case">
+      <h3>Staff questions</h3><p>Staff ask in plain English and get the answer from the office&#x27;s own procedures and carrier guides, with the page it came from.</p>
+      <div class="big">84.5% <small>answered right, with the right source</small></div><p>on 84 held-out staff questions, running on one office PC. 0 restricted documents shown to the wrong person.</p>
+      <p class="checks">Every answer shows its source page and date, so a person can check it; a wrong answer can be flagged in one click.</p>
+      <a class="go" href="work/questions.html">Click through it &rarr;</a></div>
+    <div class="card case">
+      <h3>Monthly upkeep</h3><p>AI vendors retire models. When that happened in this drill, the replacement was tested on the office&#x27;s own saved examples before anyone used it.</p>
+      <div class="big">8.2 <small>minutes to catch a bad model swap</small></div><p>from the swap to the automatic check flagging it, before any staff member saw an answer from it. The owner gets a one-page report each month.</p>
+      <p class="checks">Estimate, not a measurement: 595 more items a month that would have needed correction had the swap gone live unnoticed (simulated volume of a 14-person office (December 2026) times the measured drop on the test sets).</p>
+      <a class="go" href="work/upkeep.html">Click through it &rarr;</a></div>
+  </div>
+  <p class="note">The upkeep drill's two assistants were tested on items from my earlier plumbing front-desk demos (also invented). Time-saving figures are not shown because none were measured in a real office.</p>
+</div></section>
+
+<section id="wrong"><div class="wrap">
+  <h2>What happens when the AI is wrong</h2>
+  <p class="lead">It will be wrong sometimes. Each assistant is built so that a mistake gets caught by a person, or can't do harm, before it reaches a client. These screenshots are from the recordings of the four demos.</p>
+  <div class="grid">
+    <div class="card case">
+      <a href="work/documents.html"><img class="shot" src="img/wrong/review.jpg" alt="Review screen screenshot from the demo recording" loading="lazy" style="height:190px;object-fit:cover;object-position:top"></a>
+      <h3>Review screen</h3><p>Fields it is unsure of turn amber. A person checks them against the page, then approves the document. Nothing reaches the tracking sheet before that.</p></div>
+    <div class="card case">
+      <a href="work/inbox.html"><img class="shot" src="img/wrong/draft-only.jpg" alt="Draft-only screenshot from the demo recording" loading="lazy" style="height:190px;object-fit:cover;object-position:top"></a>
+      <h3>Draft-only</h3><p>Replies wait in Drafts for a person. The assistant has no permission to send, forward, move or delete mail: after the live run of 20 emails, it had sent 0.</p></div>
+    <div class="card case">
+      <a href="work/questions.html"><img class="shot" src="img/wrong/refusal.jpg" alt="Refusal screenshot from the demo recording" loading="lazy" style="height:190px;object-fit:cover;object-position:top"></a>
+      <h3>Refusal</h3><p>Asked about pay by someone outside HR, it declines and shows nothing from that folder. When the documents don&#x27;t cover a question, it says so and names who to ask.</p></div>
+    <div class="card case">
+      <a href="work/documents.html"><img class="shot" src="img/wrong/audit-log.jpg" alt="Audit log screenshot from the demo recording" loading="lazy" style="height:190px;object-fit:cover;object-position:top"></a>
+      <h3>Audit log</h3><p>Every accept, change and approval is logged with who did it and what the value was before. The inbox assistant logs every action it takes the same way.</p></div>
   </div>
 </div></section>
 
-<section id="work"><div class="wrap">
-  <h2>Results</h2>
-  <p class="lead">Every number below comes from test examples the AI never saw while it was being tuned. The three demos use made-up sample data, so you can rerun them yourself.</p>
+<section id="cloud"><div class="wrap">
+  <h2>Cloud or in your building</h2>
+  <p class="lead">Every demo was run both ways on the same held-out test items. The cloud model scored higher on 5 of the 6 quality measures below and tied on 1. The local model was faster in 3 of 4 jobs and cost less to run in 4 of 4. In your building, documents never leave the office, but you pay for the computer and its upkeep, which these running costs leave out. Which is right depends on the job and on who may see the data; I set up either.</p>
   <div class="grid">
-    <div class="card case">
-    <a href="https://github.com/rhinerad/Home-SOC-"><img src="https://raw.githubusercontent.com/rhinerad/Home-SOC-/main/visuals/homesoc-00-overview.png" alt="HomeSOC: AI that reads security alerts results chart" loading="lazy"></a>
-    <h3><a href="https://github.com/rhinerad/Home-SOC-">HomeSOC: AI that reads security alerts</a></h3><p>A home security operations center where local AI triages alerts and drafts tickets, and every rule change it proposes goes through code checks and my sign-off.</p>
-    <div class="stat"><b>26% <span class="arrow">&rarr;</span> 72%</b><span>correct verdicts on 117 held-out alerts</span></div>
-    <div class="stat"><b>45% <span class="arrow">&rarr;</span> 0.4%</b><span>bad rule changes approved by the AI reviewers</span></div>
-    <div><span class="tag">cybersecurity</span><span class="tag">Wazuh</span><span class="tag">LoRA</span><span class="tag">DSPy</span></div>
-    </div>
+    <div class="card"><h3>Documents</h3>
+      <p class="note">In your building: Fine-tuned small local (LoRA), office PC with a graphics card. Cloud: claude-haiku-5-5.</p>
+      <div class="scroll"><table class="vs"><tr><th></th><th>In your building</th><th>Cloud</th></tr>
+      <tr><td>Documents with every field right</td><td class="">84.6%</td><td class="win">98.1%</td></tr><tr><td>Seconds per document (median)</td><td class="win">3.8 s</td><td class="">9.1 s</td></tr><tr><td>Running cost per 1,000 documents</td><td class="win">$0.04</td><td class="">$0.91</td></tr><tr><td>Who sees the text</td><td>Stays on the office computer</td><td>Sent to the AI provider, under the office's own account</td></tr></table></div><a class="go" href="work/documents.html">Full comparison &rarr;</a></div>
+    <div class="card"><h3>Inbox</h3>
+      <p class="note">In your building: qwen2.5:1.5b + LoRA fine-tune, office PC with a graphics card. Cloud: claude-haiku-5-5.</p>
+      <div class="scroll"><table class="vs"><tr><th></th><th>In your building</th><th>Cloud</th></tr>
+      <tr><td>Emails sorted into the right pile</td><td class="">81.2%</td><td class="win">96.2%</td></tr><tr><td>Drafts ready to send as written</td><td class="">55.3%</td><td class="win">69.4%</td></tr><tr><td>Seconds per email (median)</td><td class="win">0.27 s</td><td class="">4.3 s</td></tr><tr><td>Running cost per 1,000 emails</td><td class="win">$0.003</td><td class="">$0.66</td></tr><tr><td>Who sees the text</td><td>Stays on the office computer</td><td>Sent to the AI provider, under the office's own account</td></tr></table></div><a class="go" href="work/inbox.html">Full comparison &rarr;</a></div>
+    <div class="card"><h3>Staff questions</h3>
+      <p class="note">In your building: qwen3:14b, office PC with a graphics card. Cloud: claude-haiku-5-5.</p>
+      <div class="scroll"><table class="vs"><tr><th></th><th>In your building</th><th>Cloud</th></tr>
+      <tr><td>Answered right with the right source</td><td class="">84.5%</td><td class="">84.5%</td></tr><tr><td>Seconds per answer (median)</td><td class="win">0.95 s</td><td class="">4.0 s</td></tr><tr><td>Running cost per 1,000 questions</td><td class="win">$0.009</td><td class="">$0.43</td></tr><tr><td>Who sees the text</td><td>Stays on the office computer</td><td>Sent to the AI provider, under the office's own account</td></tr></table></div><a class="go" href="work/questions.html">Full comparison &rarr;</a></div>
+    <div class="card"><h3>Upkeep drill (plumbing front-desk test items)</h3>
+      <p class="note">In your building: qwen2.5:7b, processor only, no graphics card. Cloud: claude-haiku-5-5.</p>
+      <div class="scroll"><table class="vs"><tr><th></th><th>In your building</th><th>Cloud</th></tr>
+      <tr><td>Emails needing no correction</td><td class="">77.5%</td><td class="win">86.2%</td></tr><tr><td>Documents needing no correction</td><td class="">95%</td><td class="win">100%</td></tr><tr><td>Seconds per email (median)</td><td class="">13.0 s</td><td class="win">3.6 s</td></tr><tr><td>Running cost per 1,000 emails</td><td class="win">$0.04</td><td class="">$0.59</td></tr><tr><td>Who sees the text</td><td>Stays on the office computer</td><td>Sent to the AI provider, under the office's own account</td></tr></table></div><a class="go" href="work/upkeep.html">Full comparison &rarr;</a></div>
+  </div>
+  <p class="note">Local running cost is electricity only, an estimate; the computer itself is not included. Cloud cost is the measured tokens at the provider's list price (checked 2026-12-04). The cloud runs went through Claude Code on a subscription, not a raw API key, so their seconds include its start-up time and their cost includes its overhead. Bold marks the better value in each row.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How working together goes</h2>
+  <p class="lead">One job at a time, measured before and after on your own examples. You decide at each step whether to go on.</p>
+  <ol class="steps">
+    <li><b>Free call.</b> You tell me which job eats your staff's time. I tell you honestly whether AI is a good fit for it.</li>
+    <li><b>Paid audit.</b> We pick one workflow, measure how it runs today, and agree in writing what "worked" will mean.</li>
+    <li><b>Fixed-price build.</b> I build it on your accounts or your machine, test it on examples it has never seen, and your staff try it with a review step.</li>
+    <li><b>Monthly plan.</b> I watch it, test every model change before it goes live, and send a one-page report each month.</li>
+  </ol>
+  <p class="note">A demo can't tell you how it will do on your paperwork; a short pilot on your own documents can. No results are promised in advance.</p>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>More work</h2>
+  <p class="lead">Earlier projects, for readers who want the technical detail.</p>
+  <div class="grid">
     <div class="card case">
     <a href="https://github.com/rhinerad/ai-email-triage-demo"><img src="img/ai-email-triage-demo.png" alt="Front-desk email triage (demo) results chart" loading="lazy"></a>
     <h3><a href="https://github.com/rhinerad/ai-email-triage-demo">Front-desk email triage (demo)</a></h3><p>Sorts a plumbing company&#x27;s inbox into urgent jobs, quotes, billing and spam, and drafts each reply. A small model that runs on an office PC.</p>
@@ -122,23 +139,16 @@ footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid
     <div><span class="tag">sample data</span><span class="tag">Wazuh</span><span class="tag">ATT&amp;CK</span></div>
     </div>
     <div class="card case">
+    <a href="https://github.com/rhinerad/Home-SOC-"><img src="https://raw.githubusercontent.com/rhinerad/Home-SOC-/main/visuals/homesoc-00-overview.png" alt="HomeSOC: AI that reads security alerts results chart" loading="lazy"></a>
+    <h3><a href="https://github.com/rhinerad/Home-SOC-">HomeSOC: AI that reads security alerts</a></h3><p>A home security operations center where local AI triages alerts and drafts tickets, and every rule change it proposes goes through code checks and my sign-off. Results are in its README.</p>
+    <div><span class="tag">cybersecurity</span><span class="tag">Wazuh</span><span class="tag">LoRA</span><span class="tag">DSPy</span></div>
+    </div>
+    <div class="card case">
     <a href="https://github.com/rhinerad/local-agent-core"><img src="https://raw.githubusercontent.com/rhinerad/local-agent-core/main/docs/visuals/local-agent-architecture.png" alt="local-agent-core: a private AI assistant results chart" loading="lazy"></a>
     <h3><a href="https://github.com/rhinerad/local-agent-core">local-agent-core: a private AI assistant</a></h3><p>The assistant I run on my own PC: tool use, file work and ComfyUI, with safety gates so it can only do what I allow.</p>
-    <div class="stat"><b>89</b><span>tests on the safety modules, passing on any OS</span></div>
     <div><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">AI safety</span></div>
     </div>
   </div>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <h2>How I work</h2>
-  <p class="lead">The same four steps for every job.</p>
-  <ol class="steps">
-    <li><b>Collect real examples.</b> A few hundred of your emails, forms or tickets, with the right answer for each.</li>
-    <li><b>Measure first.</b> Score an off-the-shelf model on examples set aside for testing, before any tuning.</li>
-    <li><b>Tune and measure again.</b> Tune the prompt or the model itself, then score it on the same untouched test set.</li>
-    <li><b>Keep it on a short leash.</b> Read-only access where possible, code checks on every answer, and a person signs off on anything that changes something.</li>
-  </ol>
 </div></section>
 
 <section id="about"><div class="wrap">
@@ -152,11 +162,11 @@ footer{padding:28px 0 48px;color:var(--ink2);font-size:14px;border-top:1px solid
   <p class="lead">Tell me the one task you wish a computer would just handle. I'll tell you honestly whether AI is a good fit for it.</p>
   <div class="contact">
     <span class="email">rhineduran@gmail.com</span>
-    <a class="btn" href="mailto:rhineduran@gmail.com?subject=An%20AI%20task%20for%20my%20business">Email me</a>
+    <a class="btn" href="mailto:rhineduran@gmail.com?subject=An%20AI%20task%20for%20my%20office">Email me</a>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap">Rhine · Knoxville, TN · No trackers or cookies on this page.</div></footer>
+<footer><div class="wrap">Rhine · Knoxville, TN · All office data on this site is invented sample data. No trackers or cookies on this site.</div></footer>
 </body>
 </html>
