@@ -6,7 +6,7 @@
   first, then law and accounting versions with the same layout and different examples. The measured
   figures always come from the sample insurance agency's demos, and say so.
 - The sample monthly report from the upkeep demo (copied as it is).
-- The data-handling sheet from the pilot kit (rendered from its Markdown, brackets left for Rhine to fill).
+- The data-handling sheet from the pilot kit, as a sample filled in for the made-up office (rendered from its Markdown).
 No prices: the site and these sheets leave pricing to the conversation.
 """
 import argparse
@@ -20,7 +20,7 @@ from sitedata import HERE, Sourced, check_inputs, facts, g
 
 OUT = HERE / "sales-pack"
 # The pilot kit sits two folders up, beside the folder of repos; --data-sheet points elsewhere.
-DATA_SHEET = HERE.parent.parent / "ai-business" / "pilot-kit" / "06-data-handling-sheet.md"
+DATA_SHEET = HERE.parent.parent / "ai-business" / "pilot-kit" / "06-data-handling-sample.md"
 CONTACT = "Rhine  |  Knoxville, TN  |  rhineduran@gmail.com  |  rhinerad.github.io"
 SITE = "https://rhinerad.github.io/"
 
@@ -174,7 +174,9 @@ def render_markdown(md_text, tag):
     pdf.add_page()
     lines = md_text.splitlines()
     i = 0
-    strip = lambda t: latin(re.sub(r"\*\*(.+?)\*\*", r"\1", re.sub(r"(?<!\*)\*(?!\*)(.+?)\*", r"\1", t)))
+    def strip(t):
+        t = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r"\1 (\2)", t)          # links: "text (url)"
+        return latin(re.sub(r"\*\*(.+?)\*\*", r"\1", re.sub(r"(?<!\*)\*(?!\*)(.+?)\*", r"\1", t)))
     while i < len(lines):
         ln = lines[i].rstrip()
         if ln.startswith("# "):
@@ -232,7 +234,7 @@ def main():
     shutil.copyfile(src.path("upkeep", "docs/sample-monthly-report.pdf"), OUT / "sample-monthly-report.pdf")
     made.append("sample-monthly-report.pdf")
     if a.data_sheet.exists():
-        render_markdown(a.data_sheet.read_text(encoding="utf-8"), "Template: fill the [brackets] for each office").output(str(OUT / "data-handling-sheet.pdf"))
+        render_markdown(a.data_sheet.read_text(encoding="utf-8"), "Sample, filled in for a made-up office").output(str(OUT / "data-handling-sheet.pdf"))
         made.append("data-handling-sheet.pdf")
     else:
         print(f"note: {a.data_sheet.name} not found; kept the existing data-handling-sheet.pdf")
